@@ -1,0 +1,11 @@
+# Place your ONNX model here
+#
+# Example:
+#   gallerykeeper.onnx  — Your custom-trained YOLO11 model exported to ONNX
+#
+# To export from PyTorch:
+#   from ultralytics import YOLO
+#   model = YOLO('gallerykeeper_best.pt')
+#   model.export(format='onnx', imgsz=640, simplify=True)
+#
+# Models are excluded from git (see .gitignore).

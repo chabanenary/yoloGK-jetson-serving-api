@@ -1,0 +1,17 @@
+# =============================================================================
+# GalleryKeeper Serving API — Python dependencies (Jetson Nano)
+# =============================================================================
+#
+# The L4T base image already includes:
+#   - onnxruntime-gpu (with CUDA/TensorRT support)
+#   - numpy
+#   - pillow
+#   - opencv
+#
+# We only install what's missing: FastAPI and its dependencies.
+# =============================================================================
+
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+python-multipart==0.0.9
+pydantic==2.9.0

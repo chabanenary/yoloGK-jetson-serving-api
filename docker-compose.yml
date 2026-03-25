@@ -1,0 +1,33 @@
+# =============================================================================
+# GalleryKeeper Serving API — Docker Compose (Jetson Nano)
+# =============================================================================
+#
+# Usage:
+#   docker compose up --build
+#
+# Prerequisites:
+#   - NVIDIA JetPack installed on the Jetson Nano
+#   - nvidia-container-runtime configured as default Docker runtime
+#     (see docs/JETSON_SETUP.md)
+#
+# =============================================================================
+
+version: "3.8"
+
+services:
+  gallerykeeper-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: gallerykeeper-api
+    ports:
+      - "8000:8000"
+    volumes:
+      # Mount models directory — swap models without rebuilding
+      - ./models:/app/models
+    environment:
+      - MODEL_PATH=/app/models/gallerykeeper.onnx
+      - LOG_LEVEL=info
+      - NVIDIA_VISIBLE_DEVICES=all
+    runtime: nvidia
+    restart: unless-stopped
