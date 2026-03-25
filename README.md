@@ -428,7 +428,7 @@ Typical inference times on **Jetson Nano** (640×640 image):
 
 ## License
 
-[Specify your license here]
+MIT License - see LICENSE file for details
 
 ---
 
@@ -436,14 +436,24 @@ Typical inference times on **Jetson Nano** (640×640 image):
 
 Contributions welcome! Please:
 1. Fork the repository
-2. Create a feature branch
-3. Submit a pull request with tests
+2. Create a feature branch (`git checkout -b feature/your-feature`)
+3. Commit your changes (`git commit -m 'feat: add your feature'`)
+4. Push to the branch (`git push origin feature/your-feature`)
+5. Submit a pull request with tests and documentation
 
 ---
 
-## Support
+## Support & Resources
 
-- 📖 [Jetson Setup Guide](docs/JETSON_SETUP.md)
-- 🐍 [Python Client Example](client_example.py)
-- 📝 [API Documentation](http://localhost:8000/docs) (Swagger UI)
-- 🔧 [Model Info](models/README.md) (if available)
+- 📖 [Jetson Nano Setup Guide](docs/JETSON_SETUP.md) — Complete deployment instructions
+- 🐍 [Python Client Example](client_example.py) — CLI tool for batch processing
+- 📝 [API Documentation](http://localhost:8000/docs) — Auto-generated Swagger UI (when running locally)
+- 🐛 [Issues](https://github.com/chabanenary/yoloGK-jetson-serving-api/issues) — Report bugs or request features
+
+---
+
+## Repository
+
+**GitHub:** [chabanenary/yoloGK-jetson-serving-api](https://github.com/chabanenary/yoloGK-jetson-serving-api)
+
+Built with ❤️ for edge AI on Jetson devices.
